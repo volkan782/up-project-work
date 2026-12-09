@@ -1,11 +1,13 @@
 ---
 project_outline: "[[00-project/01-project-outline]]"
 title: "Presentation 2: Multiplayer Synchronization"
-text-scale: 115%
+text-scale: 65%
+table-scale: 90%
+code-scale: 80%
 ---
 
 <!-- @slide Title -->
-<!-- @scale 70% -->
+<!-- @scale 110% -->
 # Client-Side Prediction and Server Reconciliation in a Multiplayer Game
 
 Presentation 2: Initial Technical Proposal
