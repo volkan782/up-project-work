@@ -90,12 +90,11 @@ The first prototype will verify this choice before supervisor confirmation and v
 ## Proposed architecture
 
 ```mermaid
-flowchart TD
-    C["Client: input and local prediction"] -->|"Numbered inputs"| N["Network simulator: both directions"]
-    N --> S["Server: validate and simulate"]
-    S -->|"Authoritative snapshots"| N
-    N --> R["Client: reconcile local state and interpolate remote state"]
-    R -->|"Update local simulation state"| C
+flowchart LR
+    C["Client"] -->|"Inputs"| N["Network simulator"]
+    N --> S["Server"]
+    S -->|"Snapshots"| N
+    N --> C
 ```
 
 - Clients and server share the same movement rules.
